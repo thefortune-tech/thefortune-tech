@@ -1,6 +1,48 @@
 # Hi, I'm Adeyemi Fortune 👋
 ### Mobile Software Engineer | Flutter & Full-Stack Mobile Solutions
+# 💫 About Me
+**Mobile Software Engineer | Flutter & Cross-Platform Specialist**
 
+Results-driven engineer focused on converting client concepts into high-performance, maintainable mobile software.
+
+* 🏗 **Architecture & State:** Clean Architecture, MVVM, and hybrid state management using Riverpod and BLoC.
+* ⚙️ **Automated DevOps:** Streamlining deployment cycles with GitHub Actions for continuous integration, unit/widget testing, and automated release builds.
+* 💾 **Performance & Persistence:** Building offline-first resilience using Hive and Dio with reactive backend sync via Cloud Firestore.
+* 🧪 **Testing Suite:** Unit Testing, Widget Testing, Mocktail, and BlocTest for reliable production builds.
+
+---
+
+## 🌐 Socials & Contact
+[![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?style=for-the-badge&logo=YouTube&logoColor=white)](https://youtube.com/@Fortune_Dev)
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://instagram.com/fortune.tech_dev)
+[![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?style=for-the-badge&logo=TikTok&logoColor=white)](https://tiktok.com/@fortune_dev_tech)
+[![X](https://img.shields.io/badge/X-black.svg?style=for-the-badge&logo=X&logoColor=white)](https://x.com/h_white96312)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:adeyemifortuneadeboye@gmail.com)
+
+---
+
+## 💻 Tech Stack & Ecosystem
+![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white)
+![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white)
+![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
+![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
+
+---
+
+## 📊 GitHub Overview
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api?username=thefortune-tech&theme=transparent&hide_border=true&show_icons=true" height="150" alt="GitHub Stats"/>
+  <img src="https://streak-stats.demolab.com/?user=thefortune-tech&theme=transparent&hide_border=true" height="150" alt="GitHub Streak"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=thefortune-tech&theme=transparent&hide_border=true&layout=compact" height="150" alt="Top Languages"/>
+</p>
+
+---
+
+### ✍️ Developer Quote
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 Results-driven Mobile Software Engineer specializing in architecture-level, production-grade cross-platform mobile applications for iOS and Android using Flutter & Dart. 
 
 Expert in implementing advanced hybrid state management frameworks (Riverpod & BLoC), clean architecture patterns, offline-first local persistence, and automated CI/CD deployment pipelines.
