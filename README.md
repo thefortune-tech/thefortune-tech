@@ -1,85 +1,122 @@
 # Hi, I'm Adeyemi Fortune 👋
-### Mobile Software Engineer | Flutter & Full-Stack Mobile Solutions
-# 💫 About Me
-**Mobile Software Engineer | Flutter & Cross-Platform Specialist**
 
-Results-driven engineer focused on converting client concepts into high-performance, maintainable mobile software.
+### Software Engineer | Flutter & Backend Engineering
 
-* 🏗 **Architecture & State:** Clean Architecture, MVVM, and hybrid state management using Riverpod and BLoC.
-* ⚙️ **Automated DevOps:** Streamlining deployment cycles with GitHub Actions for continuous integration, unit/widget testing, and automated release builds.
-* 💾 **Performance & Persistence:** Building offline-first resilience using Hive and Dio with reactive backend sync via Cloud Firestore.
-* 🧪 **Testing Suite:** Unit Testing, Widget Testing, Mocktail, and BlocTest for reliable production builds.
+I build cross-platform applications and backend systems, with a focus on clean architecture, maintainable code, reliable APIs, and database design.
 
----
+## 💫 About Me
 
-## 🌐 Socials & Contact
-[![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?style=for-the-badge&logo=YouTube&logoColor=white)](https://youtube.com/@Fortune_Dev)
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://instagram.com/fortune.tech_dev)
-[![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?style=for-the-badge&logo=TikTok&logoColor=white)](https://tiktok.com/@fortune_dev_tech)
-[![X](https://img.shields.io/badge/X-black.svg?style=for-the-badge&logo=X&logoColor=white)](https://x.com/h_white96312)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:adeyemifortuneadeboye@gmail.com)
+- 📱 Building cross-platform applications with **Flutter and Dart**.
+- ⚙️ Developing backend services and REST APIs with **Node.js, TypeScript, and Express.js**.
+- 🗄️ Working with **PostgreSQL, Prisma ORM, and Firebase** for data management.
+- 🏗️ Applying **Clean Architecture, BLoC, Riverpod, and Repository Pattern** to software development.
+- 🧪 Writing automated tests and using **GitHub Actions** for continuous integration.
+- 👥 Gaining technical leadership experience through collaborative software projects.
 
----
+## 🛠️ Tech Stack
 
-## 💻 Tech Stack & Ecosystem
-![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white)
-![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
+**Languages**
 
----
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-## 📊 GitHub Overview
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=thefortune-tech&theme=transparent&hide_border=true&show_icons=true" height="150" alt="GitHub Stats"/>
-  <img src="https://streak-stats.demolab.com/?user=thefortune-tech&theme=transparent&hide_border=true" height="150" alt="GitHub Streak"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=thefortune-tech&theme=transparent&hide_border=true&layout=compact" height="150" alt="Top Languages"/>
-</p>
-
----
-
-### ✍️ Developer Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-Results-driven Mobile Software Engineer specializing in architecture-level, production-grade cross-platform mobile applications for iOS and Android using Flutter & Dart. 
-
-Expert in implementing advanced hybrid state management frameworks (Riverpod & BLoC), clean architecture patterns, offline-first local persistence, and automated CI/CD deployment pipelines.
-
----
-
-### 🛠 Technical Ecosystem & Stack
+**Mobile Development**
 
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Hive](https://img.shields.io/badge/Hive-FFB300?style=for-the-badge&logoColor=black)
+
+**Backend & Databases**
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
+
+**Tools & Engineering Practices**
+
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 
-* **Architecture & State Management:** Clean Architecture, MVVM, Hybrid Riverpod + BLoC, Repository Pattern, Dependency Injection.
-* **Networking & Persistence:** Dio, RESTful APIs, JSON Parsing, Hive Local Caching, Cloud Firestore streams.
-* **Testing & DevOps:** Unit Testing, Widget Testing, Mocktail, BlocTest, GitHub Actions CI/CD (Automated APK Build & Release Pipelines).
+- **Architecture:** Clean Architecture, Repository Pattern, Dependency Injection.
+- **State Management:** BLoC, Riverpod.
+- **Backend:** REST API Development, Authentication, Authorization, Request Validation.
+- **Database:** Relational Database Design, Prisma ORM, Database Migrations.
+- **Security:** JWT, Password Hashing, RBAC, Helmet, CORS, Rate Limiting.
+- **Testing:** Unit Testing, Widget Testing, Mocktail, bloc_test.
+
+## 🚀 Featured Projects
+
+### 1. AI Crypto Chat
+**Flutter · Dart · Firebase · Gemini · BLoC · Riverpod**
+
+A crypto tracking application with an AI-powered assistant, Google authentication, and synchronized chat history.
+
+- Integrated CoinGecko API for cryptocurrency market data.
+- Implemented Gemini-powered crypto conversations.
+- Used Clean Architecture with BLoC and Riverpod.
+- Added offline caching with Hive and automated testing.
+
+[View Repository](https://github.com/thefortune-tech/ai-crypto-chat)
+
+### 2. OAU Campus Jobs
+**TypeScript · Node.js · Express.js · PostgreSQL · Prisma**
+
+A university job platform connecting students and employers.
+
+- Developed REST APIs for job listings, applications, saved jobs, and employer verification.
+- Implemented JWT authentication and role-based access control.
+- Designed relational database models and versioned migrations.
+- Added request validation, rate limiting, and centralized error handling.
+
+[View Repository](https://github.com/thefortune-tech/oau-campus-jobs)
+
+### 3. Personal Finance API
+**TypeScript · Node.js · Express.js · PostgreSQL · Prisma**
+
+A backend-only personal finance API built to explore backend architecture and database engineering.
+
+- Implemented user registration and login.
+- Added password hashing and JWT authentication.
+- Used Zod for request validation.
+- Applied structured error handling.
+
+[View Repository](https://github.com/thefortune-tech/personal-finance-api)
+
+### 4. Expense Tracker
+**Flutter · Dart · Hive · BLoC · Riverpod**
+
+A local-first expense tracking application with multi-currency support, budgeting, and spending analytics.
+
+[View Repository](https://github.com/thefortune-tech/expense-tracker)
+
+### 5. Job Tracker
+**Flutter · Dart · Hive · GoRouter**
+
+A job application tracking application built with Clean Architecture, repository abstraction, and automated testing.
+
+[View Repository](https://github.com/thefortune-tech/job-tracker)
+
+## 📊 GitHub Statistics
+
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api?username=thefortune-tech&show_icons=true&theme=transparent&hide_border=true" height="165" alt="GitHub Statistics"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=thefortune-tech&layout=compact&theme=transparent&hide_border=true" height="165" alt="Top Languages"/>
+</p>
+
+## 🌐 Connect With Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/adeyemi-fortune-adeboye-6317a7457/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/thefortune-tech)
+[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@Fortune_Dev)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/fortune.tech_dev)
+[![TikTok](https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://tiktok.com/@fortune_dev_tech)
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/h_white96312)
+
+📧 **Email:** [adeyemifortuneadeboye@gmail.com](mailto:adeyemifortuneadeboye@gmail.com)
 
 ---
 
-### ⚡ Engineering Capabilities & Highlights
-
-* ⚙️ **Automated CI/CD Pipelines:** Configured custom GitHub Actions workflows for automated unit/widget testing and verified production release builds on every commit.
-* 🏗 **Hybrid State & Clean Architecture:** Building modular apps that separate UI, business logic, and data layers for maintainable enterprise applications.
-* 💾 **Offline-First Resilience:** Integrated intelligent local caching strategies (Hive) to eliminate network lag and maintain seamless UI responsiveness offline.
-* 🧪 **Test-Driven Reliability:** Extensive experience writing robust test suites utilizing Mocktail and BlocTest to ensure continuous application stability.
-
----
-
-### 📈 GitHub Overview
-
-![Fortune's GitHub stats](https://github-readme-stats.vercel.app/api?username=thefortune-tech&show_icons=true&theme=dark)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=thefortune-tech&layout=compact&theme=dark)
-
----
-
-### 💬 Connect & Inquiries
-* **Email:** [adeyemifortuneadeboye@gmail.com](mailto:adeyemifortuneadeboye@gmail.com)
-* **YouTube:** [@Fortune_Dev](https://youtube.com/@Fortune_Dev)
-* **Instagram:** [@fortune.tech_dev](https://www.instagram.com/fortune.tech_dev?stkn=NGpiaXFzODByM3Q5&utm_source=qr)
+*Building, learning, and improving through practical engineering.*
